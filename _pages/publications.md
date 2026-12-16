@@ -26,11 +26,6 @@ Submitted in *Physical Review D*, 2026
 
 Recommended citation: R. Abbasi et al. (IceCube Collaboration), "Estimating the sensitivity of the IceCube Upgrade to probe the interior of the Earth using atmospheric neutrino oscillations", arXiv: [2608.06543 [hep-ex]](https://arxiv.org/abs/2608.06543){:target="_blank"}
 
-## [New constraints on non-unitary neutrino mixing from 8 years of IceCube DeepCore atmospheric neutrino data](https://arxiv.org/abs/2607.02355){:target="_blank"}
-
-Accepted in [*Physical Review D* (2026)](https://doi.org/10.1103/266n-9qrs){:target="_blank"}
-
-Recommended citation: Sharmistha Chattopadhyay, Anil Kumar, Sanjib Kumar Agarwalla, "New constraints on non-unitary neutrino mixing from 8 years of IceCube DeepCore atmospheric neutrino data", arXiv: [2607.02355 [hep-ph]](https://arxiv.org/abs/2607.02355){:target="_blank"}
 
 ## [Constraints on long-range neutrino interactions from a variety of $U(1)^\prime$ symmetries using atmospheric neutrinos at IceCube DeepCore](https://arxiv.org/abs/2606.03443){:target="_blank"}
 
